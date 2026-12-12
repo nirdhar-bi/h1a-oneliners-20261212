@@ -1,0 +1,1 @@
+By 2027 a Bitcoin transaction will be signed by an agent that has never seen a wallet, and its memo will say "gm".
